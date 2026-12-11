@@ -19,18 +19,23 @@ html{
 }
 
 
-@keyframes input{
+@keyframes in{
 
+	0%{
+		height: 1rem;
+		width: 5rem;
+		outline: 1px black solid;	
+	}
 
 	100%{
 		height: 1rem;
 		width: 10rem;
 		outline: 1px white solid;
 	}
+	
 }
 
 body{
-	
 
 	background-color: var(--c1);
 	font-family: "Helvetica", sans-serif;
@@ -39,14 +44,18 @@ body{
 
 }
 
-input[type=radio]:not{
+input:not([type=radio]){
 	height: 1rem;
 	width: 5rem;
 	outline: 1px black solid;	
 }
 
-input:focus[type=radio]:not{
-	animation-name: input;
+input:not([type=radio]):focus{
+	animation-name: in;
 	animation-duration: 500ms;
-	animation-fill-mode: both;
+	animation-fill-mode: forwards;
+}
+
+input[disabled]:hover{
+	cursor: not-allowed;
 }
