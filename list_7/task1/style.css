@@ -18,43 +18,34 @@ html{
 	font-size: 16px;
 }
 
+@keyframes c1_to_c4{
+	0% {
+		background-color: var(--c1);
+		color: var(--c4);
+	}
+	100% {
+		background-color: var(--c4);
+		color: var(--c1);
+	}
+}
+
 body{
 	
-	background-color: var(--c4);
+	animation-name: c1_to_c4;
+	animation-duration: 2s;
+	animation-iteration-count: infinite;
+	animation-direction: alternate;
+
+	background-color: var(--c1);
 	font-family: "Helvetica", sans-serif;
-	
-	min-width: none;height: 90vh;
+	height: 90vh;
 	padding: 1rem;
 
 }
 
-main{
-	display: grid;
-	gap: 1rem;
+h1{
+	animation-name: c1_to_c4;
+	animation-duration: 2s;
+	animation-direction: alternate;
+	animation-iteration-count: infinite;	
 }
-
-div{
-	width: 8rem;
-	height: 4.5rem;
-
-	background: var(--c3);
-}
-
-@media screen and (max-device-width: 599px){
-	main{
-		grid-template-columns: 8rem; 
-	}
-}
-
-@media screen and (min-device-width: 600px) and (max-device-width: 1199px){
-	main{
-		grid-template-columns: 8rem 8rem; 
-	}
-}
-
-@media screen and (min-device-width: 1200px){
-	main{
-		grid-template-columns: 8rem 8rem 8rem; 
-	}
-}
-

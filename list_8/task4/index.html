@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+	<head>
+		<meta charset="UTF-8">
+		<title>Lista 8</title>
+		<link rel="stylesheet" href="style.css">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+	</head>
+
+	<body>
+		<h1>Formularz</h1>
+		<form method="get" action="/">
+			
+			<label>Imię: <br><input type="text" name="name" placeholder="Jan" required></label><br><br>
+			<label>Nazwisko: <br><input type="text" name="surname" placeholder="Kowalski" required></label><br><br>
+			<label>e-mail: <br><input type="email" name="email" placeholder="das@wp.pl" required></label><br><br>
+			<label>Hasło: <br><input type="password" name="password" placeholder="*********" required></label><br><br>
+			<label>Powtórz hasło: <br><input type="password-check" name="password" placeholder="*********" required></label><br><br>
+			<label>Adres: <br><input type="text" name="address" placeholder="Wrocław, 58-100, Biała 2"></label><br><br>
+			<label>Zdjęcie profilowe: <br><input type="file" name="file"></label><br><br>
+
+			<p>Rodzaj subskrybcji</p>
+			<select name="sub-type">
+				<option value="sub1">sub1</option>
+				<option value="sub2" selected>sub2</option>
+				<option value="sub3">sub3</option>
+			</select><br><br>
+
+			<p>Chcesz otrzymywać newsletter?</p>
+			<label><input type="radio" name="newsletter" value>Tak</label>
+			<label><input type="radio" name="newsletter" value>Nie</label><br><br>
+
+			<p>Uwagi:</p>
+			<textarea name="additional comment"></textarea><br><br>
+
+			<input type="submit" value="Wyślij">
+			<input type="reset" value="Zresetuj">
+		</form>
+	</body>
+</html>

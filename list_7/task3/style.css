@@ -1,0 +1,48 @@
+:root{
+	--c1: #FCF0DA;
+	--c2: #F2C46A;
+	--c3: #7E7C28;
+	--c4: #4C4541;
+	
+	--fl: #e0e0e0;
+	--fd: #303030;
+}
+
+*{
+	padding: 0;
+	margin: 0;
+	
+}
+
+html{
+	font-size: 16px;
+}
+
+body{
+
+	background-color: var(--c1);
+	font-family: "Helvetica", sans-serif;
+	height: 90vh;
+	padding: 1rem;
+
+	color: var(--c4);
+
+}
+
+@keyframes widen{
+	0% {width: 2rem}
+	100% {width: 6rem}
+}
+
+input{
+	width: 2rem;
+}
+
+input:focus{
+	animation-name: widen;
+	animation-duration: 500ms;
+	animation-direction: normal;
+	animation-iteration-count: 1;
+	animation-fill-mode: forwards;
+
+}
